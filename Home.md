@@ -1,1 +1,1 @@
-Welcome to the WAI2K wiki!
+There's actually a guide but it was saved to a PDF (no markdown for wiki yet) you can find on the discord help channel. [Check it out~](https://discord.gg/2tt5Der)
