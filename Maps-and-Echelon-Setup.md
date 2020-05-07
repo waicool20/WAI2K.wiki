@@ -9,6 +9,11 @@ Corpse dragging, DPS must be at slot 2 of echelon 1
 Echelon 1: XXX, DPS, TANK, XXX, XXX  
 Echelon 2: DPS
 
+| Safe |      |      |
+|------|------|------|
+| Safe | Safe | Tank |
+| Safe | Safe |      |
+
 # 4-6
 
 Echelon 1: XXX  
@@ -30,13 +35,31 @@ Corpse dragging, Zas must be at slot 2 of echelon 1
 Echelon 1: XXX, Zas, XXX, XXX, XXX  
 Echelon 2: Zas
 
+| XXX |     |     |
+|-----|-----|-----|
+| Zas |     |     |
+| XXX | XXX | XXX |
+
 # 10-4E
 
 Echelon 1: Hydra kill team  
 Echelon 2: XXX
+Example M4 Mod team
+
+|- | Grizz | M4A1 |
+|-----|---------|------|
+|- | Calico  |      |
+|- |         |      |
 
 # 11-5
 
 Echelon 1: XXX, DPS, XXX, XXX, XXX  
 Echelon 2: DPS  
 Echelon 3: XXX
+
+| -   |     |     |
+|-----|-----|-----|
+| xxx | xxx | xxx |
+| xxx | xxx |     |
+
+18000 damage in ~11sec for beans
