@@ -43,8 +43,8 @@ Echelon 2: Zas
 # 10-4E
 
 Echelon 1: Hydra kill team  
-Echelon 2: XXX
-Example M4 Mod team
+Echelon 2: XXX  
+Example Hydra kill team  
 
 |- | Grizz | M4A1 |
 |-----|---------|------|
