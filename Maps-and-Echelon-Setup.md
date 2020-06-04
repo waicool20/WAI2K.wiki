@@ -24,6 +24,18 @@ Echelon 2: Any boss fighting team
 Echelon 1: XXX  
 Echelon 2: Any boss fighting team
 
+# 6-4N
+
+Echelon 1: Boss Fighting team with a HG  
+Echelon 2: XXX
+
+To not get griefed by the mortar use one RF and a doll in the rightmost column
+
+|       |   AR/RF  |      |
+|:-----:|:--------:|:----:|
+| RF/HG | AR/RF/HG | Tank |
+|       |   AR/RF  |      |  
+
 # 6-6
 
 Echelon 1: Any boss fighting team
