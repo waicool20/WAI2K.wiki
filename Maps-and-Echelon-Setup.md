@@ -19,6 +19,10 @@ Echelon 2: DPS
 Echelon 1: XXX  
 Echelon 2: Any boss fighting team
 
+4-6-Nodes (Basic and Int data farming)  
+
+Echelon 1&2: Dummies
+
 # 5-6
 
 Echelon 1: XXX  
