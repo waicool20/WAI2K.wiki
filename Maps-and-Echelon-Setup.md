@@ -2,7 +2,7 @@ Implemented maps have different echelon setup requirements due to deploy order a
 
 Setup your echelons accordingly.
 
-# 0-2
+# 0-2 / 0-2-EX
 
 Corpse dragging, DPS must be at slot 2 of echelon 1
 
@@ -13,6 +13,18 @@ Echelon 2: DPS
 |------|------|------|
 | Safe | Safe | Tank |
 | Safe | Safe |      |
+
+# 1-6 
+
+Echelon 1: Any boss fighting team 
+
+# 2-6
+Echelon 1: Any boss fighting team
+
+# 3-6 / 3-4E
+
+Echelon 1: Any boss fighting team  
+Echelon 2: Dummy  
 
 # 4-6
 
