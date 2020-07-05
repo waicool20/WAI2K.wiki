@@ -1,5 +1,7 @@
 WAI2K can be integrated with Discord via YuuBot. This enables users to query the status of the script when they're away from the scripting PC.
 
+![Stats Command](https://raw.githubusercontent.com/waicool20/WAI2K/master/screenshots/stats-command.png)
+
 # Prerequisite
 
 Join the Waifu Auto Discord
@@ -23,6 +25,10 @@ You can use commands to communicate with YuuBot. They are:
 
    You will receive a reply from Yuu containing your API key:
 
-   ![Config Directory](https://raw.githubusercontent.com/waicool20/WAI2K/master/screenshots/api-command.png)
-   
+   ![API Command](https://raw.githubusercontent.com/waicool20/WAI2K/master/screenshots/api-command.png)
 
+3. In WAI2K go to Preferences>YuuBot and enter your API key there, if the key is valid then it should turn the box green:
+
+   ![Key OK](https://raw.githubusercontent.com/waicool20/WAI2K/master/screenshots/key-ok.png)
+
+   Remember to save preferences!
