@@ -2,6 +2,19 @@ Implemented maps have different echelon setup requirements due to deploy order a
 
 Setup your echelons accordingly.
 
+# EventIsomerBox (Boxes/Intel/P22/medals)
+
+Must have unlocked "Faith of Blood II"
+Make sure difficulty is set to normal 
+
+Echelon 1: Main farm team eg (1AR+2HG)  
+Echelon 2: Dummy (occasionally will get attacked by zombies)  
+Echelon 3: Second farm team eg (1AR+1HG)  
+Echelon 4: Dummy (safe)  
+
+Its a little jank, you get 2 checks at p22 + usually 1 more if you S rank
+8 boxes/sortie (and 20 intel) 
+
 # 0-2 / 0-2-EX
 
 Corpse dragging, DPS must be at slot 2 of echelon 1
