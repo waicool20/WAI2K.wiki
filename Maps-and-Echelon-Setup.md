@@ -13,7 +13,9 @@ Echelon 3: Second farm team eg (1AR+1HG)
 Echelon 4: Dummy (safe)  
 
 Its a little jank, you get 2 checks at p22 + usually 1 more if you S rank
-8 boxes/sortie (and 20 intel) 
+8 boxes/sortie (and 20 intel)  
+
+Known issues: it breaks the first run after you hit the intel limit
 
 # 0-2 / 0-2-EX
 
