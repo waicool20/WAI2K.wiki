@@ -104,7 +104,7 @@ If you are still having problems, you can try seeking help and reporting your ha
 
 ## Setting up WAI2K
 
-The latest version can always be downloaded [here](https://ci.appveyor.com/project/waicool20/wai2k/build/artifacts).
+The latest version can always be downloaded [here](https://github.com/waicool20/WAI2K/releases/tag/Latest).
 
 Just download the .jar File and the asset zip under artifacts and place them in a folder. If you have Java installed correctly you can now open the .jar File with a double click.
 The first time you run WAI2K, you will be asked to download additional files for the character recognition to work, download those and the asset folder. Unzip it and place it in the Folder WAI2K has created next to the .jar File. That folder should now look like the following:  
