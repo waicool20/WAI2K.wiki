@@ -2,12 +2,6 @@ Implemented maps have different echelon setup requirements due to deploy order a
 
 Setup your echelons accordingly.
 
-# SummerShells (Wheel of Fortune)
-
-Shells and Python drop chances  
-Echelon 1: Any farm team  
-Echelon 2: Dummy  
-
 # 0-2 / 0-2-EX
 
 Corpse dragging, DPS must be at slot 2 of echelon 1
@@ -76,6 +70,7 @@ Echelon 2: Zas
 
 # 10-4E
 
+Fully Supply version of the map
 Echelon 1&2 : Dummies  
 Echelon 3: Hydra Kill team  
 Example Hydra kill team  
@@ -84,6 +79,13 @@ Example Hydra kill team
 |-----|---------|------|
 |- | Calico  |      |
 |- |         |      |
+ 
+# 10-4EDrag  
+
+Corpse Drag version   
+Echelon 1: XXX, DPS, XXX, XXX, XXX  
+Echelon 2: DPS  
+Echelon 3: Dummy 
 
 # 11-5
 
