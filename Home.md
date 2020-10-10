@@ -88,6 +88,10 @@ Click finish to create your Device. Configuration file should now look somewhat 
 
 You should now be able to start your emulator. Do that and install the game.
 
+## GPU Acceleration
+
+WAI2K can also utilize your GPU for hardware acceleration for certain AI related tasks, [check out the relevant guide](https://github.com/waicool20/WAI2K/wiki/GPU-Acceleration).
+
 ## Emulator is Slow
 
 ### Intel 
