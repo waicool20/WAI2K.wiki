@@ -1,5 +1,3 @@
-# GPU Acceleration
-
 WAI2K uses a variety of neural networks which can be accelerated through GPU.
 
 With GPU acceleration, the inference time for the main map detection model can be brought down anywhere from 4000-10000 ms to down to 300 ms on average. This shaves on time each sortie, boosting your SPH and script responsiveness.
