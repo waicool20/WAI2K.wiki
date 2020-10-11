@@ -2,7 +2,9 @@ Implemented maps have different echelon setup requirements due to deploy order a
 
 Setup your echelons accordingly.
 
-# 0-2 / 0-2-EX
+# EXP Levelling maps
+
+## 0-2 / 0-2-EX
 
 Corpse dragging, DPS must be at slot 2 of echelon 1
 
@@ -12,51 +14,9 @@ Echelon 2: DPS
 | Safe |      |      |
 |------|------|------|
 | Safe | Safe | Tank |
-| Safe | Safe |      |
+| Safe | Safe |      |  
 
-# 1-6 
-
-Echelon 1: Any boss fighting team 
-
-# 2-6
-Echelon 1: Any boss fighting team
-
-# 3-6 / 3-4E
-
-Echelon 1: Any boss fighting team  
-Echelon 2: Dummy  
-
-# 4-6
-
-Echelon 1: XXX  
-Echelon 2: Any boss fighting team
-
-4-6-Nodes (Basic and Int data farming)  
-
-Echelon 1&2: Dummies
-
-# 5-6
-
-Echelon 1: XXX  
-Echelon 2: Any boss fighting team
-
-# 6-4N
-
-Echelon 1: Boss Fighting team with a HG  
-Echelon 2: XXX
-
-To not get griefed by the mortar use one RF and a doll in the rightmost column
-
-|       |   AR/RF  |      |
-|:-----:|:--------:|:----:|
-| RF/HG | AR/RF/HG | Tank |
-|       |   AR/RF  |      |  
-
-# 6-6
-
-Echelon 1: Any boss fighting team
-
-# 8-1N
+## 8-1N
 
 Corpse dragging, Zas must be at slot 2 of echelon 1
 
@@ -68,7 +28,28 @@ Echelon 2: Zas
 | Zas |     |     |
 | XXX | XXX | XXX |
 
-# 10-4E
+
+
+## 11-5
+
+Echelon 1: XXX, DPS, XXX, XXX, XXX  
+Echelon 2: DPS  
+Echelon 3: XXX
+
+| -   |     |     |
+|-----|-----|-----|
+| xxx | xxx | xxx |
+| xxx | xxx |     |
+
+18000 damage in ~11sec for beans  
+
+# Cores & Other Farming  
+
+## 4-6-Nodes (Basic and Int data farming)  
+
+Echelon 1&2: Dummies  
+
+## 10-4E
 
 Fully Supply version of the map
 Echelon 1&2 : Dummies  
@@ -80,22 +61,53 @@ Example Hydra kill team
 |- | Calico  |      |
 |- |         |      |
  
-# 10-4EDrag  
+## 10-4EDrag  
 
 Corpse Drag version   
 Echelon 1: XXX, DPS, XXX, XXX, XXX  
 Echelon 2: DPS  
 Echelon 3: Dummy 
 
-# 11-5
+# Map specific doll/SPEQ farming 
 
-Echelon 1: XXX, DPS, XXX, XXX, XXX  
-Echelon 2: DPS  
-Echelon 3: XXX
+## 1-6 
 
-| -   |     |     |
-|-----|-----|-----|
-| xxx | xxx | xxx |
-| xxx | xxx |     |
+Echelon 1: Any boss fighting team 
 
-18000 damage in ~11sec for beans
+## 2-6
+Echelon 1: Any boss fighting team
+
+## 3-6 / 3-4E
+
+Echelon 1: Any boss fighting team  
+Echelon 2: Dummy  
+
+## 4-6
+
+Echelon 1: Any boss fighting team  
+Echelon 2: Dummy 
+
+## 5-6
+
+Echelon 1: Any boss fighting team  
+Echelon 2: Dummy 
+
+## 2-4N  
+
+Echelon 1: Any night farm team  
+(to kill the 5988CE Dragoon on the east side)  
+
+## 4-4N  
+
+Echelon 1: Any RFHG team  
+Echelon 2: Dummy
+
+## 6-4N
+
+Echelon 1: Boss Fighting team (RFHG recommended)  
+Echelon 2: Dummy
+
+## 6-6
+
+Echelon 1: Any boss fighting team
+
