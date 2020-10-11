@@ -6,6 +6,8 @@ Setup your echelons accordingly.
 
 ## 0-2 / 0-2-EX
 
+Both maps are the functionally identical but 0-2-Ex doesn't use the AI map engine, instead it just clicks a set of fixed regions.
+
 Corpse dragging, DPS must be at slot 2 of echelon 1
 
 Echelon 1: XXX, DPS, TANK, XXX, XXX  
