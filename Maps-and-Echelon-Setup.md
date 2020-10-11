@@ -26,8 +26,7 @@ Echelon 2: Zas
 | XXX |     |     |
 |-----|-----|-----|
 | Zas |     |     |
-| XXX | XXX | XXX |
-
+| XXX | XXX | XXX |  
 
 
 ## 11-5
@@ -45,7 +44,7 @@ Echelon 3: XXX
 
 # Cores & Other Farming  
 
-## 4-6-Nodes (Basic and Int data farming)  
+## 4-6-Nodes (Basic and Intermediate data)  
 
 Echelon 1&2: Dummies  
 
@@ -68,11 +67,12 @@ Echelon 1: XXX, DPS, XXX, XXX, XXX
 Echelon 2: DPS  
 Echelon 3: Dummy 
 
-# Map specific doll/SPEQ farming 
+# Boss drop farming
 
 ## 1-6 
 
-Echelon 1: Any boss fighting team 
+Echelon 1: Any boss fighting team  
+Note: Sometimes Scarecrow escapes  
 
 ## 2-6
 Echelon 1: Any boss fighting team
@@ -92,6 +92,12 @@ Echelon 2: Dummy
 Echelon 1: Any boss fighting team  
 Echelon 2: Dummy 
 
+## 6-6
+
+Echelon 1: Any boss fighting team
+
+# Special Equipment farming
+
 ## 2-4N  
 
 Echelon 1: Any night farm team  
@@ -107,7 +113,4 @@ Echelon 2: Dummy
 Echelon 1: Boss Fighting team (RFHG recommended)  
 Echelon 2: Dummy
 
-## 6-6
-
-Echelon 1: Any boss fighting team
 
