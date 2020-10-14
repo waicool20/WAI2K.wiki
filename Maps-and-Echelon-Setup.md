@@ -1,6 +1,13 @@
 Implemented maps have different echelon setup requirements due to deploy order and other implementation details. 
 
 Setup your echelons accordingly.
+# Event  
+
+## GSGNewFork  
+Angelica/Medals/Daily tokens  
+
+Echelon 1: Farm team (eg. 1AR1HG)  
+Echelon 2: Dummy  
 
 # EXP Levelling maps
 
