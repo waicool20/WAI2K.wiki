@@ -17,13 +17,29 @@ Currently GPU acceleration is only available on systems with Nvidia graphics car
 
 ## Setting up Environment Variables (Windows only)
 
+
 If you don't know how to edit environment variables, go look it up, plenty of articles out there
 
-1. Append to the Path variable at the beginning/top:
+1. Search "Environment" or find it in Control Panel -> System -> Advanced system settings
+
+2. "Environment Variables..." button bottom right
+
+3. Double click "Path" in System variables _not_ User Variables  
+
+![System Variables- Path](screenshots/GPU-accel-windows1.png?raw=true)
+
+4. Append to the Path variable at the beginning/top:
 
     `C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v10.2\bin\`
 
+![Add Path Variable](screenshots/GPU-accel-windows2.png?raw=true)
+
+Make sure to click OK, you may need to reboot for path variables to apply.
+
 You may run into issues with CUDA detection if there's a path variable referencing Nvidia PhysX, so you might want to remove that one if GPU acceleration doesn't work.
+
+If still not working remember to check if your driver version is recent enough  
+Look for it in Add or Remove Programs -> NVIDIA Graphics Driver
 
 ***
 
