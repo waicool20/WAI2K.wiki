@@ -26,13 +26,13 @@ If you don't know how to edit environment variables, go look it up, plenty of ar
 
 3. Double click "Path" in System variables _not_ User Variables  
 
-![System Variables- Path](screenshots/GPU-accel-windows1.png?raw=true)
+![System Variables- Path](https://raw.githubusercontent.com/waicool20/WAI2K/master/screenshots/GPU-accel-windows1.png)
 
 4. Append to the Path variable at the beginning/top:
 
     `C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v10.2\bin\`
 
-![Add Path Variable](screenshots/GPU-accel-windows2.png?raw=true)
+![Add Path Variable](https://raw.githubusercontent.com/waicool20/WAI2K/master/screenshots/GPU-accel-windows2.png)
 
 Make sure to click OK, you may need to reboot for path variables to apply.
 
