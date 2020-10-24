@@ -2,20 +2,24 @@
 
 ## Preface
 
-This Guide is targeted towards anyone who seeks to set up and run WAI2K on their machine. As with all written Documentation this work is prone to eventually be outdated. In that case you might want to visit the projects [Discord](https://discord.gg/2tt5Der), where you may find News, Updates and lots of strange people.
+This Guide is targeted towards anyone who seeks to set up and run WAI2K on their machine. As with all written documentation this work is prone to eventually be outdated. In that case you might want to visit the projects [Discord](https://discord.gg/2tt5Der), where you may find News, Updates and lots of strange people.
 
 ## Requirements
 
 ### Everyone
 
-* Java 8 (JDK recommended)
+* [Java 11 or above](https://adoptopenjdk.net/)
 * [Android Studio Emulator](https://developer.android.com/studio)
-* Intel CPU recommended as it works best with Android Studio Emulator
-* Decent amount of RAM (8GB+)
 
 ### Windows Users
 
 * [Visual C Redistributable](https://support.microsoft.com/en-hk/help/2977003/the-latest-supported-visual-c-downloads)
+
+## Recommended Hardware
+
+* Intel CPU recommended as it works best with Android Studio Emulator
+* Decent amount of RAM (8GB+)
+* Nvidia GPU for hardware acceleration
 
 ## Emulator Setup
 
@@ -31,7 +35,7 @@ Click Next, select your OS. Choose Android 8.1 here or this won’t work.
 Click Next again. Now you should be able to switch to advanced Settings. Things to be done here:
 * Switch to landscape Mode (Resolution has to be 2160x1080)
 * Uncheck Device Frame
-* Assign some more RAM ( ~2.5GB works best so far)
+* Assign some more RAM ( ~2.5GB works best so far, emulator supports max 4GB)
 
 Click finish to create your Device. Configuration file should now look somewhat like this:
 
