@@ -3,11 +3,11 @@ Implemented maps have different echelon setup requirements due to deploy order a
 Setup your echelons accordingly.
 # Event  
 
-## HalloweenSoap 
-KVSK / Nova medals / Daily shop currency 
+## Open Bag Surprise
+Cx4 Storm / Nova medals / Daily shop currency 
 
-Echelon 1: Any doll (eg. 1AR)  
-Echelon 2: Any doll (eg. 1AR) 
+Echelon 1: Any farm team (eg. 1AR1HG)  
+Echelon 2: Dummy
 
 # EXP Levelling maps
 
