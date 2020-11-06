@@ -53,6 +53,11 @@ Echelon 3: XXX
 
 # Cores & Other Farming  
 
+## 4-3E-Nodes (Cores and leveling 50-70)
+
+Echelon 1 - Kill team
+Echelon 2 - Dummy
+
 ## 4-6-Nodes (Basic and Intermediate data)  
 
 Echelon 1&2: Dummies  
