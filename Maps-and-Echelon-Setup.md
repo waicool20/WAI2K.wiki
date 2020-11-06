@@ -55,7 +55,7 @@ Echelon 3: XXX
 
 ## 4-3E-Nodes (Cores and leveling 50-70)
 
-Echelon 1 - Kill team (frontal F formation)
+Echelon 1 - Kill team (frontal F formation)  
 Echelon 2 - Dummy
 
 ## 4-6-Nodes (Basic and Intermediate data)  
