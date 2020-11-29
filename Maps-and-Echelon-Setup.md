@@ -3,11 +3,14 @@ Implemented maps have different echelon setup requirements due to deploy order a
 Setup your echelons accordingly.
 # Event  
 
-## Open Bag Surprise
-Cx4 Storm / Nova medals / Daily shop currency 
+## SC2-4-Ex (Kord/Platinum medals)  
 
-Echelon 1: Any farm team (eg. 1AR1HG)  
-Echelon 2: Dummy
+Echelon 1: Farm team  
+Echelon 2: Dummy  
+
+Sample team (17928 CE zombies are weak):  
+Sopmod + 2HGs
+
 
 # EXP Levelling maps
 
