@@ -9,7 +9,14 @@ Echelon 1: Farm team
 Echelon 2: Dummy  
 
 Sample team (17928 CE zombies are weak):  
-Sopmod + 2HGs
+Sopmod + 2HGs  
+
+## SC2-1 (Crates/SSG3000/Nova medals)  
+
+Set your stop condition to 8 sorties if you only need crates
+
+Echelon 1: Farm team (eg 1AR1HG)   
+Echelon 2: Farm team (eg 1AR1HG)   
 
 
 # EXP Levelling maps
