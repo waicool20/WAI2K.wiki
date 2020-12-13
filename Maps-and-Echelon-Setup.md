@@ -20,9 +20,8 @@ Sopmod + 2HGs
 
 ## SC3-1 (Nova Medals/SSG3000)  
 
-Echelon 1: Combat team (1AR+HG buffs if needed)
+Echelon 1: Combat team (1AR+HG buffs if needed)      
 Echelon 2: Dummy
-
 
 ## SC5-7-Ex (also Kord/Platinum medals)  
   
