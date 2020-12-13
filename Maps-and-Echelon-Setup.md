@@ -87,7 +87,7 @@ Echelon 1&2: Dummies
 
 ## 10-4E
 
-Fully Supply version of the map
+Fully Supply version of the map       
 Echelon 1&2 : Dummies  
 Echelon 3: Hydra Kill team  
 Example Hydra kill team  
