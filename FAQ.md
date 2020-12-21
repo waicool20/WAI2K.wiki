@@ -2,7 +2,7 @@
 
 ### Transition to home_status failing
 
-Solution: If you are a new player, you will be lacking some buttons in your home status menu (the yellow tab on the home screen). This can be fixed by clearing unlocking Chapter 6 or editing the locations.json file in your assets folder. Typically the only 'game' requirement to use the bot is unlocking Chapter 6. 
+If you are a new player, you will be lacking some buttons in your home status menu (the yellow tab on the home screen). This can be fixed by clearing unlocking Chapter 6 or editing the locations.json file in your assets folder. Typically the only 'game' requirement to use the bot is unlocking Chapter 6. 
 
 ### Bot restarts mid-battle OR timed out waiting for turn to end
 
