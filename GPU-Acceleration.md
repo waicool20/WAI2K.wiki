@@ -6,7 +6,7 @@ Currently GPU acceleration is only available on systems with Nvidia graphics car
 
 ## Pre-requisites: 
 - Latest Nvidia GPU drivers
-- [Nvidia CUDA 10.2](https://developer.nvidia.com/cuda-10.2-download-archive)
+- [Nvidia CUDA 11.0](https://developer.nvidia.com/cuda-11.0-download-archive)
 
 ## Installing CUDA
 
@@ -30,7 +30,7 @@ If you don't know how to edit environment variables, go look it up, plenty of ar
 
 4. Append to the Path variable at the beginning/top:
 
-    `C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v10.2\bin\`
+    `C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.0\bin\`
 
 ![Add Path Variable](https://raw.githubusercontent.com/waicool20/WAI2K/master/screenshots/GPU-accel-windows2.png)
 
@@ -48,7 +48,7 @@ If all is working well, WAI2K will show one or some other non-zero number in the
 ```
 [WAI2K] [2020-10-10 13:28:56.084] [c.w.w.v.LoaderView] INFO - Loading detection model...
 [WAI2K] [2020-10-10 13:28:56.134] [a.d.p.j.LibUtils] DEBUG - Using cache dir: /home/waicool20/.djl.ai/pytorch
-[WAI2K] [2020-10-10 13:28:56.137] [a.d.p.j.LibUtils] DEBUG - Loading pytorch library from: /home/waicool20/.djl.ai/pytorch/1.6.0-cu102-linux-x86_64/0.8.0-SNAPSHOT-cu102-libdjl_torch.so
+[WAI2K] [2020-10-10 13:28:56.137] [a.d.p.j.LibUtils] DEBUG - Loading pytorch library from: /home/waicool20/.djl.ai/pytorch/1.7.0-cu110-linux-x86_64/0.9.0-SNAPSHOT-cu110-libdjl_torch.so
 [WAI2K] [2020-10-10 13:28:56.397] [a.d.p.e.PtEngine] INFO - Number of inter-op threads is 6
 [WAI2K] [2020-10-10 13:28:56.398] [a.d.p.e.PtEngine] INFO - Number of intra-op threads is 8
 [WAI2K] [2020-10-10 13:28:56.398] [a.d.e.Engine] DEBUG - Engine loaded from provider: PyTorch
