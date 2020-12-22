@@ -36,6 +36,8 @@ If you don't know how to edit environment variables, go look it up, plenty of ar
 
 Make sure to click OK, you may need to reboot for path variables to apply.
 
+Screenshots maybe out of date, follow the steps!
+
 You may run into issues with CUDA detection if there's a path variable referencing Nvidia PhysX, so you might want to remove that one if GPU acceleration doesn't work.
 
 If still not working remember to check if your driver version is recent enough  
