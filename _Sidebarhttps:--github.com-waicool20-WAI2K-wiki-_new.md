@@ -10,7 +10,7 @@
 
 ---
 
-**Developement**
+**Development**
 * [[Implementing New Maps]]
 
 ---
