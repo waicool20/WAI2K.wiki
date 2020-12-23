@@ -2,14 +2,21 @@ Implemented maps have different echelon setup requirements due to deploy order a
 
 Setup your echelons accordingly.
 
-# A Snowy Night Capriccio
+# Event - A Snowy Night Capriccio  
 
-## Map 3
+## ASNC-1 "Sangvis Orphan"(Daily currency/Nova medal/PP-19)  
+Enemies are very weak.  
+  
+Echelon 1: Any farm team (eg 1AR1HG)  
+Echelon 2: Any farm team (eg 1AR1HG)  
+Echelon 3: Dummy  
 
-Echelon 1: Any ARSMG team  
-Echelon 2: Any ARSMG team  
-Echelon 3: Any ARSMG team  
+## ASNC-3 "X-Dinnergates"(Daily currency/Platinum medal/ART556)  
+It's a night map, handguns optional.  
 
+Echelon 1: Farm team (3 battles)  
+Echelon 2: Farm team (1 battle)  
+Echelon 3: Farm team (2 battles)    
 # EXP Levelling maps
 
 ## 0-2 / 0-2-EX
