@@ -2,6 +2,14 @@ Implemented maps have different echelon setup requirements due to deploy order a
 
 Setup your echelons accordingly.
 
+# A Snowy Night Capriccio
+
+## 3
+
+Echelon 1: Any ARSMG team
+Echelon 2: Any ARSMG team
+Echelon 3: Any ARSMG team
+
 # EXP Levelling maps
 
 ## 0-2 / 0-2-EX
