@@ -4,11 +4,11 @@ Setup your echelons accordingly.
 
 # A Snowy Night Capriccio
 
-## 3
+## Map 3
 
-Echelon 1: Any ARSMG team
-Echelon 2: Any ARSMG team
-Echelon 3: Any ARSMG team
+Echelon 1: Any ARSMG team  
+Echelon 2: Any ARSMG team  
+Echelon 3: Any ARSMG team  
 
 # EXP Levelling maps
 
