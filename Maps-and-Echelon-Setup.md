@@ -25,7 +25,7 @@ Echelon 2: Farm team (1 battle)
 Echelon 3: Farm team (2 battles)    
 
 ## ASNC-4 "Ode to gifts"(FiveSeveN/PP-90[?])  
-The enemy node is very strong. Repairs will be necessary. 3AR, 1HG, 1SMG (force shield preferred) recommended.
+The enemy node is very strong. Repairs will be necessary. 3AR, 1HG, 1SMG (force shield preferred) recommended. SOPMOD recommended AR to bring along.
 
 Echelon 1: Farm team<br>
 Echelon 2: Dummy
