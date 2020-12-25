@@ -20,6 +20,6 @@
 
 ---
 
-**Archive**
+**Archives**
 * [[Archived Events Map Echelon Setup]]
 
