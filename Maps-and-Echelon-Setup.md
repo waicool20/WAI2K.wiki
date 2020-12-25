@@ -12,7 +12,7 @@ Echelon 2: Any farm team (eg 1AR1HG)
 Echelon 3: Dummy  
 
 ## ASNC-2 "Missing: Dinnergate"(Honey Badger)  
-Enemies are weak but swarmy. ARs are recommended. 1-2 ARs with 1-2 HG's. 
+Enemies are weak but swarmy. ARs are recommended. 1-2 ARs with 1-2 HGs. 
   
 Echelon 1: Farm team<br>
 Echelon 2: Dummy  
@@ -23,6 +23,13 @@ It's a night map, handguns optional.
 Echelon 1: Farm team (3 battles)  
 Echelon 2: Farm team (1 battle)  
 Echelon 3: Farm team (2 battles)    
+
+## ASNC-4 "Ode to gifts"(FiveSeveN/PP-90[?])  
+The enemy node is very strong. Repairs will be necessary. 3AR, 1HG, 1SMG (force shield preferred) recommended.
+
+Echelon 1: Farm team<br>
+Echelon 2: Dummy
+
 # EXP Levelling maps
 
 ## 0-2 / 0-2-EX
