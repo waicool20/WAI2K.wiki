@@ -14,8 +14,7 @@ Echelon 3: Dummy
 ## ASNC-2 "Missing: Dinnergate"(Honey Badger)  
 Enemies are weak but swarmy. ARs are recommended. 1-2 ARs with 1-2 HG's. 
   
-Echelon 1: Farm team
-
+Echelon 1: Farm team<br>
 Echelon 2: Dummy  
 
 ## ASNC-3 "X-Dinnergates"(Daily currency/Platinum medal/ART556)  
