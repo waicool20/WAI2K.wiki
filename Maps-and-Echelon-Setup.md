@@ -7,8 +7,8 @@ Setup your echelons accordingly.
 ## ASNC-1 "Sangvis Orphan" (Daily currency/Nova medal/PP-19)  
 Enemies are very weak.  
   
-Echelon 1: Any farm team (eg 1AR1HG)  
-Echelon 2: Any farm team (eg 1AR1HG)  
+Echelon 1: Any farm team (1 battle. eg 1AR1HG)  
+Echelon 2: Any farm team (3 battles. eg 1AR1HG)  
 Echelon 3: Dummy  
 
 ## ASNC-2 "Missing: Dinnergate" (Honey Badger)  
