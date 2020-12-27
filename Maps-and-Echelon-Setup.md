@@ -12,7 +12,8 @@ Echelon 2: Any farm team (3 battles. eg 1AR1HG)
 Echelon 3: Dummy  
 
 ## ASNC-2 "Missing: Dinnergate" (Honey Badger)  
-Enemies are weak but swarmy. ARs are recommended. 1-2 ARs with 1-2 HGs. 
+Enemies are weak but swarmy. ARs are recommended. 1-2 ARs with 1-2 HGs.  
+Note: Sometimes it won't click through the battle. Set your clicks after battle to min-9 and max-10 in settings to fix this.
   
 Echelon 1: Farm team<br>
 Echelon 2: Dummy  
@@ -25,7 +26,7 @@ Echelon 2: Farm team (1 battle)
 Echelon 3: Farm team (2 battles)    
 
 ## ASNC-4 "Ode to gifts" (FiveSeveN/PP-90[?])  
-The enemy node is very strong. Repairs will be necessary. 3AR1HG1SMG or 3AR2SMG recommended. SOPMOD recommended AR to bring along.
+The enemy node is very strong, bring your best. Repairs will be necessary. 3AR1HG1SMG or 3AR2SMG recommended. SOPMOD recommended AR to bring along.
 
 Echelon 1: Farm team<br>
 Echelon 2: Dummy
