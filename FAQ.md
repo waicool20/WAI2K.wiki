@@ -8,6 +8,11 @@ If you are a new player, you will be lacking some buttons in your home status me
 
 Sometimes the bot will error during battle and restart (if game restart is turned on). The most common reason for this to happen is your battle timeout under 'Profile > Combat' is set too low. If you are taking a while for your battles then you may want to set this to something higher. Keep in mind that the Android emulator tends to slow down with prolonged use so if your battle timeout works initially it may not work when the emulator slows down. If you notice significant slowdown issues after prolonged use, try a higher battle timeout. 60 seconds is the default but you may need something more than 95 seconds depending on your situation. [It is also recommended to turn on GPU acceleration if you have an Nvidia GPU](https://github.com/waicool20/WAI2K/wiki/GPU-Acceleration) and [follow the tips for your CPU to speed up your emulator.](https://github.com/waicool20/WAI2K/wiki#emulator-is-slow)
 
+### My bot tries to send an logistics team that is already sent 
+
+The bot views logistics timers through the yellow tab on the home page. If some echelons are obscured (either thorough combat, repairs or training). It will not detect the logistic timer and attempt to send it thinking it is not sent. The fix to this is either start on the yellow tab with all logistics teams visible or remove all combat echelons and t-dolls in repairs/training from your echelons so they don't show up.
+
 ### Missing tesseract / library-tesseract
 
 Ubuntu users (and some Linux) will need to download this package: https://www.ubuntuupdates.org/package/core/focal/universe/base/tesseract-ocr
+
