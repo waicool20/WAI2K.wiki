@@ -1,8 +1,8 @@
 # Frequently asked questions
 
-### Transition to home_status failing
+### Transition to home_status failing OR Stuck on "INFO - Going to COMBAT"
 
-If you are a new player, you will be lacking some buttons in your home status menu (the yellow tab on the home screen). This can be fixed by clearing unlocking Chapter 6 or editing the locations.json file in your assets folder. Typically the only 'game' requirement to use the bot is unlocking Chapter 6. 
+If you are a new player, you will be lacking some buttons in your home status menu (the yellow tab on the home screen). This can be fixed by completing 60 missions to unlock fairies or editing the locations.json file in your assets folder. Typically the only 'game' requirement to use the bot is clearing 60 missions. The combat module requires seeing the 'fairy counter' in the combat screen which is unlocked after clearing 60 missions.
 
 ### Bot restarts mid-battle OR timed out waiting for turn to end
 
