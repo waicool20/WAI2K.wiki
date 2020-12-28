@@ -149,4 +149,7 @@ Echelon 2: Dummy
 Echelon 1: Boss Fighting team (RFHG recommended)  
 Echelon 2: Dummy
 
+# Campaigns  
+## DD-2-1 (F1/EVO3/HK45)  
+Echelon 1: Anything (EG 1HG) 
 
