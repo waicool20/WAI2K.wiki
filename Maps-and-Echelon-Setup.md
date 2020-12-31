@@ -153,3 +153,10 @@ Echelon 2: Dummy
 ## DD-2-1 (F1/EVO3/HK45)  
 Echelon 1: Anything (EG 1HG) 
 
+## DD-3-2 (UMP Special Equip)
+4 rolls for the special equip. 18k+ Night battle power recommended.<br>
+416/G11 recommended as DPS dolls. Vector or grenadier SMG recommended tank doll.<br>
+
+Echelon 1: Combat Echelon (2AR/1HG/1SMG night battle setup)<br>
+Echelon 2: Dummy<br>
+Echelon 3: Dummy<br>
