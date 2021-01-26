@@ -17,6 +17,7 @@
 
 **More Information**
 * [[FAQ]]
+* [[Tips and Tricks]]
 
 ---
 
