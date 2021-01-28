@@ -39,10 +39,20 @@ Echelon 3: XXX
 
 | -   |     |     |
 |-----|-----|-----|
-| xxx | xxx | xxx |
-| xxx | xxx |     |
+| XXX | XXX | XXX |
+| XXX | XXX |     |
 
-18000 damage in ~11sec for beans  
+18000 damage in ~11sec for beans   
+
+## 12-4E 
+
+Echelon 1: XXX, DPS, XXX, XXX, XXX
+Echelon 2: DPS  
+
+| XXX |     |     |
+|-----|-----|-----|
+| XXX | Tank|     |
+| XXX | XXX |     |
 
 # Cores & Other Farming  
 
