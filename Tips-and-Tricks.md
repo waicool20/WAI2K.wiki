@@ -9,6 +9,7 @@ From order to most effective to least effective:
 - Max upgraded equipment
 - Max skill levels
 - Calibrated equipment
+- Damage I/II or Fervor Fairy 
 - Max level (and enhanced)
 
 The leveling will occur naturally so don't worry about that.
