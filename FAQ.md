@@ -15,7 +15,3 @@ The bot views logistics timers through the yellow tab on the home page. If some 
 ### Missing tesseract / library-tesseract
 
 Ubuntu users (and some Linux) will need to download this package: https://www.ubuntuupdates.org/package/core/focal/universe/base/tesseract-ocr
-
-### How much VRAM is required to run gpu acceleration?
-
-5gb+ VRAM is recommended to run gpu acceleration Android emulator and on the bot. Anything under 5gb will require either the Android emulator or the bot run without GPU acceleration. 
