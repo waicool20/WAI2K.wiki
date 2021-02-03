@@ -1,5 +1,15 @@
 # Frequently asked questions
 
+### Debugging 
+
+Logs can be found by opening the WAI2K folder usually located at `C:\Users\<user>\.wai2k\wai2k\debug.log` (Windows) or `~/.wai2k/wai2k/debug.log` (Linux).
+
+When a crash occurs, the script usually takes a screenshot and saves it under `C:\Users\<user>\.wai2k\wai2k\debug\` (Windows) or `~/.wai2k/wai2k/debug/` (Linux).
+
+You can also open the WAI2K folder in the menu bar under `Files>Open WAI2K Folder`
+
+Consider submitting the last crash screenshot and `debug.log` file when trying to get help.
+
 ### Transition to home_status failing OR Stuck on "INFO - Going to COMBAT"
 
 If you are a new player, you will be lacking some buttons in your home status menu (the yellow tab on the home screen). This can be fixed by completing 60 missions to unlock fairies or editing the locations.json file in your assets folder. Typically the only 'game' requirement to use the bot is clearing 60 missions. The combat module requires seeing the 'fairy counter' in the combat screen which is unlocked after clearing 60 missions.
