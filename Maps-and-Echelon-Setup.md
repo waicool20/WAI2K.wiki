@@ -10,9 +10,17 @@ Echelon 1: Anything, no battles
 
 ## Division4-1
 
-Echelon 1: ARSMG
-Echelon 2: Dummy
-Echelon 3: Dummy
+Use 0-2 dragging layout with AR/SG/M16+SPEQ + HG buffers as needed.         
+_**M16 SPEQ is a hard requirement. If you do not have it, use a SG.**_        
+
+Echelon 1: Farming Echelon       
+Echelon 2: Dummy      
+Echelon 3: Dummy       
+
+| AR/HG |       |        |
+|-------|-------|--------|
+| AR/HG | AR/HG | SG/M16 |
+| AR/HG | AR/HG |        |
 
 ## Division5-1
 
