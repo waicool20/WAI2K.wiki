@@ -2,6 +2,23 @@ Implemented maps have different echelon setup requirements due to deploy order a
 
 Setup your echelons accordingly.
 
+# Division Event
+
+## DivisionNadesEx
+
+Echelon 1: Anything, no battles
+
+## Division4-1
+
+Echelon 1: ARSMG
+Echelon 2: Dummy
+Echelon 3: Dummy
+
+## Division5-1
+
+Echelon 1: ARSMG
+
+
 # EXP Levelling maps
 
 ## 0-2 / 0-2-EX
