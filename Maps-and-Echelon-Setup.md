@@ -8,6 +8,20 @@ Setup your echelons accordingly.
 
 Echelon 1: Anything, no battles
 
+## Division1-1  
+
+Echelon 1: Farming echelon (eg. 1AR1HG)
+
+## Division2-1  
+
+Echelon 1: Farming echelon (eg. 1AR1HG)  
+Echelon 2: Dummy
+
+## Division3-1  
+
+Echelon 1: Farming echelon (eg. 1AR2HG)  
+Echelon 2 & 3: Dummy
+
 ## Division4-1
 
 Use 0-2 dragging layout with AR/SG/M16+SPEQ + HG buffers as needed.         
@@ -24,8 +38,15 @@ Echelon 3: Dummy
 
 ## Division5-1
 
-Echelon 1: ARSMG
+Echelon 1: ARSMG/RFHG
 
+## Division5-2  
+
+The boss will eat up your quick repairs unless you can find a team to skip her skill  
+_try HS2000, Contender or teams with dolls in the rightmost column_
+
+Echelon 1: ARSMG  
+Echelon 2 & 3: Dummy
 
 # EXP Levelling maps
 
