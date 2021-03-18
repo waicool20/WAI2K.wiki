@@ -25,20 +25,26 @@ This Guide is targeted towards anyone who seeks to set up and run WAI2K on their
 
 Download and install Android Studio from Google. Android Studio might complain about some path issue, you need to install any SDK preferably the latest. You can do this in the SDK Manager.
 
-Now to set up your emulator go to the AVD Manager (above the SDK Manager):
-In the AVD Manager you create a new Device.
+1. On the startup menu of Android Studio, click `Configure>AVD Manager`
 
-It is recommended to use the Pixel 3 preset since it has most of the stuff we need.
+2. On the lower left corner of AVD Manager, click `Create Virtual Device`
 
-Click Next, select your OS. Choose Android 8.1 here or this won’t work.
+3. On the Phone preset screen, click the `Pixel 3` preset
 
-Click Next again. Now you should be able to switch to advanced Settings. Things to be done here:
-* Switch to landscape Mode (Resolution has to be 2160x1080)
-* Uncheck Device Frame
-* Assign some more RAM ( ~2.5GB works best so far, emulator supports max 4GB)
+4. Click Next, select `Android 8.1`, download if necessary
 
-Click finish to create your Device. Configuration file should now look somewhat like this:
+5. Click Next, now you should be able to switch to advanced Settings. Things to be done here:
+  
+    * Switch to landscape Mode (Resolution has to be 2160x1080)
+    * Uncheck Device Frame
+    * Assign some more RAM ( ~2.5GB works best so far, emulator supports max 4GB)
+    * Assign some more Internal Storage ( 10GB+, depending on how big GFL installation gets )
 
+6. Click Finish to create your Device. 
+
+Configuration file should now look somewhat like this:
+
+```
     AvdId=Pixel_3_API_27
     PlayStore.enabled=true
     abi.type=x86
@@ -87,7 +93,7 @@ Click finish to create your Device. Configuration file should now look somewhat 
     tag.display=Google Play
     tag.id=google_apis_playstore
     vm.heapSize=256
-
+```
 
 
 You should now be able to start your emulator. Do that and install the game.
