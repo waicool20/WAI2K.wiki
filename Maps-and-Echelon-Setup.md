@@ -2,51 +2,12 @@ Implemented maps have different echelon setup requirements due to deploy order a
 
 Setup your echelons accordingly.
 
-# Division Event
+# Wedding rerun Event
 
-## DivisionNadesEx
+## PhotoInfinity (Daily tokens/Medals/UMP40 and more)  
+The infinity maps drops all the dolls on the S rank?  
 
-Echelon 1: Anything, no battles
-
-## Division1-1  
-
-Echelon 1: Farming echelon (eg. 1AR1HG)
-
-## Division2-1  
-
-Echelon 1: Farming echelon (eg. 1AR1HG)  
-Echelon 2: Dummy
-
-## Division3-1  
-
-Echelon 1: Farming echelon (eg. 1AR2HG)  
-Echelon 2 & 3: Dummy
-
-## Division4-1
-
-Use 0-2 dragging layout with AR/SG/M16+SPEQ + HG buffers as needed.         
-_**M16 SPEQ is a hard requirement. If you do not have it, use a SG.**_        
-
-Echelon 1: Farming Echelon       
-Echelon 2: Dummy      
-Echelon 3: Dummy       
-
-| AR/HG |       |        |
-|-------|-------|--------|
-| AR/HG | AR/HG | SG/M16 |
-| AR/HG | AR/HG |        |
-
-## Division5-1
-
-Echelon 1: ARSMG/RFHG
-
-## Division5-2  
-
-The boss will eat up your quick repairs unless you can find a team to skip her skill  
-_try HS2000, Contender or teams with dolls in the rightmost column_
-
-Echelon 1: ARSMG  
-Echelon 2 & 3: Dummy
+Echelon 1: Any _Night_ farm team (EG 2AR1HG)
 
 # EXP Levelling maps
 
