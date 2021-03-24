@@ -9,6 +9,8 @@ The infinity maps drops all the dolls on the S rank?
 
 Echelon 1: Any _Night_ farm team (EG 2AR1HG)
 
+6 sorties for daily cap.
+
 # EXP Levelling maps
 
 ## 0-2 / 0-2-EX
