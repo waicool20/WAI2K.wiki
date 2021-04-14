@@ -31,7 +31,7 @@ Download and install Android Studio from Google. Android Studio might complain a
 
 3. On the Phone preset screen, click the `Pixel 3` preset
 
-4. Click Next, select `Android 8.1`, download if necessary
+4. Click Next, select `Android 11 x86`, download if necessary
 
 5. Click Next, now you should be able to switch to advanced Settings. Things to be done here:
   
@@ -45,10 +45,10 @@ Download and install Android Studio from Google. Android Studio might complain a
 Configuration file should now look somewhat like this:
 
 ```
-    AvdId=Pixel_3_API_27
+    AvdId=Pixel_3
     PlayStore.enabled=true
     abi.type=x86
-    avd.ini.displayname=Pixel 3 API 27
+    avd.ini.displayname=Pixel 3 API
     avd.ini.encoding=UTF-8
     disk.dataPartition.size=7544M
     fastboot.chosenSnapshotFile=
