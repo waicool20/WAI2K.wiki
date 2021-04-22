@@ -1,3 +1,4 @@
+* [[Home]]
 * [[Getting Started]]
   * [[Android Studio Emulator]]
   * [[Third Party Emulators]]
