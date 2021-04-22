@@ -1,7 +1,3 @@
-This Guide is targeted towards anyone who seeks to set up and run WAI2K on their machine. As with all written documentation this work is prone to eventually be outdated. In that case you might want to visit the projects Discord, where you may find News, Updates and lots of strange people.
-
-[<img src="https://discordapp.com/assets/fc0b01fe10a0b8c602fb0106d8189d9b.png" alt="alt text" width="200px">](https://discord.gg/2tt5Der)
-
 ## Software Requirements
 
 Please download and install these before proceeding with the rest of the guide
