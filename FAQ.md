@@ -25,3 +25,10 @@ The bot views logistics timers through the yellow tab on the home page. If some 
 ### Missing tesseract / library-tesseract
 
 Ubuntu users (and some Linux) will need to download this package: https://www.ubuntuupdates.org/package/core/focal/universe/base/tesseract-ocr
+
+
+### Cannot connect to port 62001 on Nox emulator
+
+On the off-chance that you turned on USB debugging, have resolution set and are on Android 7 and the IP connect is not working or showing it as listed devices then you may need to find the port that Nox is on.
+
+To do this first open up task manager > go to details tab > find a process name called "NoxVMSVC.exe" and note the process ID (usually in the column right beside the process name). Then open up cmd and type in "netstat -aon | findstr PID" where PID is your process ID from the previous step. Next it will show up with a bunch of ports that are LISTENING in the second column. Find the one that is >=62001. Go back to Wai2k and connect to IP using the new port.
