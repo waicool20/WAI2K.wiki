@@ -6,6 +6,8 @@ Unlike Android Studio Emulator, your device will not appear in the device list w
 
 ### Emulator Specific Documentation
 
+You need to turn on USB debugging and change resolution to 2160x1080.
+
 #### Nox `127.0.0.1:62001`
 
 Follow this guide to enable USB Debugging, root is not needed so you can skip step 3.
