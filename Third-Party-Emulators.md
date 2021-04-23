@@ -14,6 +14,8 @@ Follow this guide to enable USB Debugging, root is not needed so you can skip st
 
 https://www.bignox.com/blog/how-to-connect-android-studio-with-nox-app-player-for-android-development-and-debug/
 
+On the off-chance that connecting to IP is not working after you've enabled USB debugging, are on Android 7 and have resolution set then consult this FAQ to find the port: https://github.com/waicool20/WAI2K/wiki/FAQ#cannot-connect-to-port-62001-on-nox-emulator
+
 #### MuMu `127.0.0.1:7555`
 
 USB Debugging is already enabled by default.
