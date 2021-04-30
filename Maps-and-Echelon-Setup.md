@@ -2,14 +2,12 @@ Implemented maps have different echelon setup requirements due to deploy order a
 
 Setup your echelons accordingly.
 
-# Wedding rerun Event
+# Polarized Light
 
-## PhotoInfinity (Daily tokens/Medals/UMP40 and more)  
-The infinity maps drops all the dolls on the S rank?  
+## 1-3 (Reflector II)
 
-Echelon 1: Any _Night_ farm team (EG 2AR1HG)
-
-6 sorties for daily cap.
+Echelon 1 - DPS
+Echelon 2 - Dummy
 
 # EXP Levelling maps
 
