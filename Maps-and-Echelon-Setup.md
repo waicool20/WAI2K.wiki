@@ -6,6 +6,8 @@ Setup your echelons accordingly.
 
 ## 1-3 (Reflector II)
 
+Farms: M1895 CB
+
 Echelon 1 - DPS
 Echelon 2 - Dummy
 
