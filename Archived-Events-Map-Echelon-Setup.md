@@ -64,7 +64,7 @@ Echelon 3: Dummy
 
 ---
 
-# Wedding rerun Event
+# White Day
 
 ## PhotoInfinity (Daily tokens/Medals/UMP40 and more)  
 The infinity maps drops all the dolls on the S rank?  
