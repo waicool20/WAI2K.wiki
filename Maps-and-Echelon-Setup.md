@@ -6,7 +6,7 @@ Setup your echelons accordingly.
 
 ## 1-3 (Reflector II)
 
-Farms: M1895 CB
+Farms: M1895 CB, Nova Medals
 
 Echelon 1 - DPS
 Echelon 2 - Dummy
