@@ -1,6 +1,6 @@
 This page is for archived events. Maps exist for them but are not in use due to the event not being active.
 
-# Event - A Snowy Night Capriccio  
+# A Snowy Night Capriccio  
 
 ## ASNC-1 "Sangvis Orphan" (Daily currency/Nova medal/PP-19)  
 Enemies are very weak.  
@@ -29,6 +29,7 @@ The enemy node is very strong, bring your best. Repairs will be necessary. 3AR1H
 Echelon 1: Farm team<br>
 Echelon 2: Dummy
 
+---
 
 # Shattered Connexion 
 
@@ -60,3 +61,15 @@ _You will need a HG somewhere for vision to deploy_
 Echelon 1: XXX, DPS, XXX, XXX, XXX  
 Echelon 2: DPS  
 Echelon 3: Dummy
+
+---
+
+# Wedding rerun Event
+
+## PhotoInfinity (Daily tokens/Medals/UMP40 and more)  
+The infinity maps drops all the dolls on the S rank?  
+
+Echelon 1: Any _Night_ farm team (EG 2AR1HG)
+
+6 sorties for daily cap.
+
