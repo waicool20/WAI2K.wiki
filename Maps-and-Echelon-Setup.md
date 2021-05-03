@@ -8,14 +8,14 @@ Setup your echelons accordingly.
 
 Farms: M1895 CB, Nova Medals
 
-Echelon 1 - DPS
+Echelon 1 - DPS  
 Echelon 2 - Dummy
 
 ## 2-5 (Spectrometer II)
 
 Farms: CF-05
 
-Echelon 1 - DPS
+Echelon 1 - DPS  
 Echelon 2 - Dummy
 
 # EXP Levelling maps
