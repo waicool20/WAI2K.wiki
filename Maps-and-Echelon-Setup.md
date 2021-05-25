@@ -2,49 +2,6 @@ Implemented maps have different echelon setup requirements due to deploy order a
 
 Setup your echelons accordingly.
 
-# Polarized Light  
-
-Scripts generally reflect the Ceia [video](https://www.youtube.com/watch?v=wRiiHeBA9Kk) except where its fake news  
-Use it for echelons suggestions. All maps use
-
-Echelon 1 - DPS  
-Echelon 2 - Dummy 
-
-## 1-3 (Reflector II)
-Farms: M1895 CB, Nova Medals **CRATES**
- 
-## 1-6 (Reversibility II)
-Farms: Deagle, Platinum Medals  
-Varies from videos, occasionally misses a check to dodge hydra 
-
-## 2-1 (Polarizer II)
-
-Farms: M82, Nova Medals  
-Dumps some extra resources for speed 
-
-## 2-2 (Polarizer III)
-
-Farms: X95, Platinum Medals    
-## 2-3 (Waveguide II)
-
-Farms: SSG3000, Nova Medals  
-
-## 2-4 (Interferometer II)
-
-Farms: OTs-14, Platinum Medals 
-Lots of checks   
-
-## 2-5 (Spectrometer II)
-
-Farms: CF-05,  Nova Medals
-
-## 3-2 (Recrystallization Resolution III)
-
-Farms: KVSK, Nova Medals  
-## 3-4 (Asymmetric Induction II)
-
-Farms: ACR, Platinum Medals  
-
 # EXP Levelling maps
 
 ## 0-2 / 0-2-EX
