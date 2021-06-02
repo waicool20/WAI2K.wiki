@@ -2,11 +2,11 @@ Unlike Android Studio Emulator, your device will not appear in the device list w
 
 ![](https://cdn.discordapp.com/attachments/561821603936206851/834846725570297906/unknown.png)
 
+**For all emulators you need to turn on USB debugging and change resolution to 2160x1080**
+
 ---
 
 ### Emulator Specific Documentation
-
-You need to turn on USB debugging and change resolution to 2160x1080.
 
 #### Nox `127.0.0.1:62001`
 
