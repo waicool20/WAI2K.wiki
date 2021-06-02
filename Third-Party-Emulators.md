@@ -20,3 +20,11 @@ On the off-chance that connecting to IP is not working after you've enabled USB 
 
 USB Debugging is already enabled by default.
 
+#### Bluestacks 5 `127.0.0.1:5555`
+
+Go to settings and turn on `Android Debug Bridge`
+
+![](https://cdn.discordapp.com/attachments/561821603936206851/849603206136856586/unknown.png)
+
+And optionally enable `Hardware decoding` of ASTC textures for better performance when using [the optimized client](https://github.com/waicool20/WAI2K/wiki/Tips-and-Tricks#improve-game-performance-and-script-reliability)
+
