@@ -26,5 +26,9 @@ Go to settings and turn on `Android Debug Bridge`
 
 ![](https://cdn.discordapp.com/attachments/561821603936206851/849603206136856586/unknown.png)
 
+Then you must enable compatibility mode or else the emulator client screen will turn black/not update after you run WAI2K
+
+![](https://cdn.discordapp.com/attachments/561821603936206851/849603405215432704/unknown.png)
+
 And optionally enable `Hardware decoding` of ASTC textures for better performance when using [the optimized client](https://github.com/waicool20/WAI2K/wiki/Tips-and-Tricks#improve-game-performance-and-script-reliability)
 
