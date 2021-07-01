@@ -14,6 +14,10 @@ Consider submitting the last crash screenshot and `debug.log` file when trying t
 
 If you are a new player, you will be lacking some buttons in your home status menu (the yellow tab on the home screen). This can be fixed by completing 60 missions to unlock fairies and clearing up to 8-5 to unlock HoCs. Typically the only 'game' requirement to use the bot are these two. The combat module requires seeing the 'fairy counter' in the combat screen which is unlocked after clearing 60 missions. Home_Status check requires all the button in the home status screen (yellow button on the home screen) which requires clearing normal maps up to 8-5. 
 
+### ERROR - Uncaught error java.awt.image.RasterFormatException: (y + height) is outside of Raster 
+
+If you get this error either the emulator has crashed which means you have to restart both the emulator or bot. Or you have training happening under your 4 logistics teams. Simply remove the T-Doll from the formation that is in training in formations under the logistics teams and this error should fix itself. It is recommended to have your logistics teams as your last 4 formations to prevent this error.
+
 ### Bot restarts mid-battle OR timed out waiting for turn to end
 
 Sometimes the bot will error during battle and restart (if game restart is turned on). The most common reason for this to happen is your battle timeout under 'Profile > Combat' is set too low. If you are taking a while for your battles then you may want to set this to something higher. Keep in mind that the Android emulator tends to slow down with prolonged use so if your battle timeout works initially it may not work when the emulator slows down. If you notice significant slowdown issues after prolonged use, try a higher battle timeout. 60 seconds is the default but you may need something more than 95 seconds depending on your situation. [It is also recommended to turn on GPU acceleration if you have an Nvidia GPU](https://github.com/waicool20/WAI2K/wiki/GPU-Acceleration) and [follow the tips for your CPU to speed up your emulator.](https://github.com/waicool20/WAI2K/wiki#emulator-is-slow)
