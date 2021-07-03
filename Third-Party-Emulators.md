@@ -20,6 +20,8 @@ On the off-chance that connecting to IP is not working after you've enabled USB 
 
 USB Debugging is already enabled by default.
 
+Orange MuMu does not work, it is not a true emulator and so it doesn't provide all of the Android functionality that ADB requires. 
+
 #### Bluestacks 5 `127.0.0.1:5555`
 
 Go to settings and turn on `Android Debug Bridge`
