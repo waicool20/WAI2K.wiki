@@ -10,22 +10,17 @@ Join the Waifu Auto Discord
 
 # Commands
 
-You can use commands to communicate with YuuBot. They are:
-
-| Commands | Alias | Function |
-| --------- | -------- | -- |
-| \!wai2k -k | --key    |  Yuu tells you your secret key. |
-| \!wai2k -s | --status |  Yuu tells you the status of your script. Use only at `#spam` |
+You can use the `/wai2k` command to communicate with YuuBot.
 
 # How to set it up
 
 1. Join the discord.
 
-2. Go to #spam and type `!wai2k -k`, Yuu will ping you your API key
+2. Go to #spam and type `/wai2k key`, Yuu will ping you your API key
 
    You will receive a reply from Yuu containing your API key:
 
-   ![API Command](https://raw.githubusercontent.com/waicool20/WAI2K/master/screenshots/api-command.png)
+   ![API Command](https://cdn.discordapp.com/attachments/561821603936206851/868871733665464320/unknown.png)
 
 3. In WAI2K go to Preferences>YuuBot and enter your API key there, if the key is valid then it should turn the box green:
 
