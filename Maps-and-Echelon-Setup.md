@@ -2,23 +2,6 @@ Implemented maps have different echelon setup requirements due to deploy order a
 
 Setup your echelons accordingly.  
 
-# Event - Far Side of the Sea   
-_**All maps farm daily shells for the exchange shop and use;  **_
-
-_**Echelon 1: Farm team  **_
-
-Note: Set you repair threshold to 80% if your farm team wants to repair when a doll loses a link  
-
-## FSOTS-1 / Island Getaway (Mk 12, Nova Medals)  
-1AR1HG  
-## FSOTS-2 / Wheel of Fortune (Python, Platinum Medals)  
-1-2AR1-2HG  
-Occasionally this will be 4 battles
-## FSOTS-3 / Into the Dangerous Unknown (M82A1, Platinum Medals)  
-Some mix of ARHGSMG or 5HG  
-## FSTOS-4 / Last of the Summer Days (M870, Platinum Medals)  
-RFHG or 5HG  
-
 # EXP Levelling maps
 
 ## 0-2 / 0-2-EX
