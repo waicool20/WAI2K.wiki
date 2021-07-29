@@ -17,7 +17,7 @@ Download and install Android Studio from Google. Android Studio might complain a
     * Switch to landscape Mode (Resolution has to be 2160x1080)
     * Uncheck Device Frame
     * Assign some more RAM ( ~2.5GB works best so far, emulator supports max 4GB)
-    * Assign some more Internal Storage ( 10GB+, depending on how big GFL installation gets )
+    * Assign some more Internal Storage ( 40GB+, depending on how big GFL installation gets )
 
 6. Click Finish to create your Device. 
 
@@ -29,7 +29,7 @@ Configuration file should now look somewhat like this:
     abi.type=x86
     avd.ini.displayname=Pixel 3 API
     avd.ini.encoding=UTF-8
-    disk.dataPartition.size=7544M
+    disk.dataPartition.size=40544M
     fastboot.chosenSnapshotFile=
     fastboot.forceChosenSnapshotBoot=no
     fastboot.forceColdBoot=no
