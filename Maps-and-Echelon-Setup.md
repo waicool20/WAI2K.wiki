@@ -2,6 +2,18 @@ Implemented maps have different echelon setup requirements due to deploy order a
 
 Setup your echelons accordingly.  
 
+# Event - Far Side of the Sea   
+_**All maps farm daily shells for the exchange shop and use;  **_
+
+_**Echelon 1: Farm team  **_
+
+Note: Set you repair threshold to 80% if your farm team wants to repair when a doll loses a link  
+
+# Event - DJ Max - Glory Day collab
+
+## DJMax 1-1 (Thunder / Daily Currency / Nova Medals)  
+1HG (level 100) or any combat echelon above 2k power. 
+
 # EXP Levelling maps
 
 ## 0-2 / 0-2-EX
