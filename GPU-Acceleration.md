@@ -6,7 +6,7 @@ Currently GPU acceleration is only available on systems with Nvidia graphics car
 
 ## Pre-requisites: 
 - Latest Nvidia GPU drivers
-- [Nvidia CUDA 11.0+](https://developer.nvidia.com/cuda-11.0-download-archive)
+- [Nvidia CUDA 11.0 or 11.1](https://developer.nvidia.com/cuda-11.1.0-download-archive)
 - 5gb+ VRAM
 
 ## Installing CUDA
