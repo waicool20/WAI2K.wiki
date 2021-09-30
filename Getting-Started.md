@@ -35,3 +35,5 @@ Here is a checklist of items you will want to take a look at before pressing the
   - Certain AI related tasks can be greatly sped up when this is set up.
 - [[Discord Integration]]
   - You can enable script notifications delivered via Discord
+- [[FAQ]]
+  - Frequently asked questions. The answer to your next question might be here!
