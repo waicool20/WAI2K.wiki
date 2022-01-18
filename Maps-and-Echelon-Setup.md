@@ -59,6 +59,13 @@ Echelon 2: DPS
 | XXX | Tank|     |
 | XXX | XXX |     |
 
+## 13-4
+
+DPS options: MicroUZI mod, Vector, 416 mod
+
+Echelon 1: XXX, DPS, XXX, XXX, XXX
+Echelon 2: DPS
+
 # Cores & Other Farming  
 
 ## 4-3E-Nodes (Cores and leveling 50-70)
