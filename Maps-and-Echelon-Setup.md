@@ -63,7 +63,7 @@ Echelon 2: DPS
 
 DPS options: MicroUZI mod, Vector, 416 mod
 
-Echelon 1: XXX, DPS, XXX, XXX, XXX
+Echelon 1: XXX, DPS, XXX, XXX, XXX  
 Echelon 2: DPS
 
 # Cores & Other Farming  
