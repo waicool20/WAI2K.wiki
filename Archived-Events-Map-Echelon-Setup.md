@@ -1,6 +1,13 @@
 This page is for archived events. Maps exist for them but are not in use due to the event not being active.
 
-# Event - Far Side of the Sea   
+# DJ Max - Glory Day collab
+
+## DJMax 1-1 (Thunder / Daily Currency / Nova Medals)  
+1HG (level 100) or any combat echelon above 5k power. 
+
+---
+
+# Far Side of the Sea   
 _**All maps farm daily shells for the exchange shop and use;  **_
 
 _**Echelon 1: Farm team  **_
@@ -16,6 +23,8 @@ Occasionally this will be 4 battles
 Some mix of ARHGSMG or 5HG  
 ## FSTOS-4 / Last of the Summer Days (M870, Platinum Medals)  
 RFHG or 5HG  
+
+---
 
 # Polarized Light  
 
@@ -59,6 +68,8 @@ Farms: KVSK, Nova Medals
 ## 3-4 (Asymmetric Induction II)
 
 Farms: ACR, Platinum Medals  
+
+---
 
 # A Snowy Night Capriccio  
 
