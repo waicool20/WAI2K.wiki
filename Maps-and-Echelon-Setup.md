@@ -2,11 +2,6 @@ Implemented maps have different echelon setup requirements due to deploy order a
 
 Setup your echelons accordingly.  
 
-# Event - DJ Max - Glory Day collab
-
-## DJMax 1-1 (Thunder / Daily Currency / Nova Medals)  
-1HG (level 100) or any combat echelon above 5k power. 
-
 # EXP Levelling maps
 
 ## 0-2 / 0-2-EX
