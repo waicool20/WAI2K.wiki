@@ -2,6 +2,15 @@ Implemented maps have different echelon setup requirements due to deploy order a
 
 Setup your echelons accordingly.  
 
+# Event  
+
+## Va11-4 - Chicken Breast (Sei/Platinum medals/Shop currency)  
+Echelon 1: Farm team (Eg 1AR)  
+Echelon 2: Dummy  
+
+## Va11-5 - Fear of Public Speaking (Kord/Platinum medals/Shop currency)  
+Echelon 1: Farm team (Eg 1HG2AR)  
+
 # EXP Levelling maps
 
 ## 0-2 / 0-2-EX
