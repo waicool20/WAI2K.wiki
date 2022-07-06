@@ -2,14 +2,13 @@ Implemented maps have different echelon setup requirements due to deploy order a
 
 Setup your echelons accordingly.  
 
-# Event  
+# Event - The Waves Wrangler  
+All maps use 1 Echelon, use whatever is cheap eg. handguns
 
-## Va11-4 - Chicken Breast (Sei/Platinum medals/Shop currency)  
-Echelon 1: Farm team (Eg 1AR)  
-Echelon 2: Dummy  
-
-## Va11-5 - Fear of Public Speaking (Kord/Platinum medals/Shop currency)  
-Echelon 1: Farm team (Eg 1HG2AR)  
+## TWW-1  (UKM-2000/Nova medals/Shopcurrency)  
+## TWW-2  (SL8/Platinum medals/Shopcurrency)  
+## TWW-3  (JS9/Platinum medals/Shopcurrency)  
+## TWW-4  (Lusa/Platinum medals/Shopcurrency)  
 
 # EXP Levelling maps
 
