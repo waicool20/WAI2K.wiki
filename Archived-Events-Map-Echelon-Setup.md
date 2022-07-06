@@ -1,5 +1,14 @@
 This page is for archived events. Maps exist for them but are not in use due to the event not being active.
 
+# Jill
+
+## Va11-4 - Chicken Breast (Sei/Platinum medals/Shop currency)  
+Echelon 1: Farm team (Eg 1AR)  
+Echelon 2: Dummy  
+
+## Va11-5 - Fear of Public Speaking (Kord/Platinum medals/Shop currency)  
+Echelon 1: Farm team (Eg 1HG2AR)  
+
 # DJ Max - Glory Day collab
 
 ## DJMax 1-1 (Thunder / Daily Currency / Nova Medals)  
