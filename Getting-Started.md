@@ -2,7 +2,7 @@
 
 Please download and install these before proceeding with the rest of the guide
 
-* [Java 11 or above](https://adoptopenjdk.net/)
+* [Java 11 or above](https://adoptium.net)
 * [Visual C Redistributable](https://support.microsoft.com/en-hk/help/2977003/the-latest-supported-visual-c-downloads) (Windows Only)
 
 ## Recommended Hardware
