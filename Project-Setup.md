@@ -1,5 +1,3 @@
-# Setup the project
-
 It is recommended to use IntelliJ IDE as there are run configurations already setup
 
 ```bash
