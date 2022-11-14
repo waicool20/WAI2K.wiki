@@ -9,6 +9,7 @@
 ---
 
 **Development**
+* [[Developer's Guide]]
 * [[Implementing New Maps]]
 
 ---
