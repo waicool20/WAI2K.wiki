@@ -38,7 +38,7 @@ Co-ordinates are measured x,y,w,h and describe a rectangle within the screen reg
 Nodes represent sub-regions like these:  
 ![Nodes](https://cdn.discordapp.com/attachments/418194464054575104/779291643441709056/unknown.png)
 
-_Homography_ maps use some ai wizardry shit in the models folder to estimate where nodes are in the game viewport, they require:   
+_Homography_ maps use an AI model to estimate where nodes are in the game viewport, they require:   
 * [map.png](https://github.com/waicool20/WAI2K/blob/master/assets/combat/maps/0-2/map.png)    
 * [map.json](https://github.com/waicool20/WAI2K/blob/master/assets/combat/maps/0-2/map.json) 
   
