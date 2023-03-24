@@ -39,8 +39,8 @@ Nodes represent sub-regions like these:
 ![Nodes](https://cdn.discordapp.com/attachments/418194464054575104/779291643441709056/unknown.png)
 
 _Homography_ maps use an AI model to estimate where nodes are in the game viewport, they require:   
-* [map.png](https://github.com/waicool20/WAI2K/blob/master/assets/combat/maps/0-2/map.png)    
-* [map.json](https://github.com/waicool20/WAI2K/blob/master/assets/combat/maps/0-2/map.json) 
+* [map.png](https://github.com/waicool20/WAI2K/blob/master/modules/assets/combat/maps/0-2/map.png)    
+* [map.json](https://github.com/waicool20/WAI2K/blob/master/modules/assets/combat/maps/0-2/map.json) 
   
 The map.png is what the emulator screenshot will be compared to for node prediction, map.json lists the nodes of interest in relation to map.png. i.e measured from the image, not the whole screen.  
 
