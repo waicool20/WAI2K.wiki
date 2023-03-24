@@ -14,18 +14,18 @@ AbsoluteMapRunner   HomographyMapRunner
  0-2-Ex, 8-1N etc.        0-2, X-6, 2-4N
 ```
 
-[MapRunner](https://github.com/waicool20/WAI2K/blob/master/src/main/kotlin/com/waicool20/wai2k/script/modules/combat/MapRunner.kt)
+[MapRunner](https://github.com/waicool20/WAI2K/blob/master/modules/core/src/main/kotlin/com/waicool20/wai2k/script/modules/combat/MapRunner.kt)
 
-[AbsoluteMapRunner](https://github.com/waicool20/WAI2K/blob/master/src/main/kotlin/com/waicool20/wai2k/script/modules/combat/AbsoluteMapRunner.kt)
+[AbsoluteMapRunner](https://github.com/waicool20/WAI2K/blob/master/modules/core/src/main/kotlin/com/waicool20/wai2k/script/modules/combat/AbsoluteMapRunner.kt)
 
-[HomographyMapRunner](https://github.com/waicool20/WAI2K/blob/master/src/main/kotlin/com/waicool20/wai2k/script/modules/combat/HomographyMapRunner.kt)
+[HomographyMapRunner](https://github.com/waicool20/WAI2K/blob/master/modules/core/src/main/kotlin/com/waicool20/wai2k/script/modules/combat/HomographyMapRunner.kt)
 
 # Assets for Maps  
 
 Assets are placed in their relevant named directory inside `assets/combat/maps/`
 
 _Absolute_ maps perform no image matching on map nodes and blindly click a region assuming the thing of interest is there, they require:  
-* [map.json](https://github.com/waicool20/WAI2K/blob/master/assets/combat/maps/8-1N/map.json)   
+* [map.json](https://github.com/waicool20/WAI2K/blob/master/modules/assets/combat/maps/8-1N/map.json)   
  
 Co-ordinates are measured x,y,w,h and describe a rectangle within the screen region.
 ```
