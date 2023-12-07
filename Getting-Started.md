@@ -12,7 +12,7 @@ Please download and install these before proceeding with the rest of the guide
 
 ## Emulator Setup
 
-All emulators MUST be set to `2160x1080 (WxH)` resolution.
+All emulators MUST be set to `1920x1080 (WxH)` resolution.
 
 * [[Android Studio Emulator]]
 * [[Third Party Emulators]]
